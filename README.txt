@@ -3,8 +3,10 @@ meddo.pl – makieta nowej strony
 
 Zawartość
 ---------
-index.html         strona główna
-system-ris.html    podstrona „System RIS” (wzór dla pozostałych podstron)
+index.html           strona główna
+system-ris.html      podstrona „System RIS” (wzór dla pozostałych podstron)
+system-pacs.html     podstrona „System PACS”
+teleradiologia.html  podstrona „Teleradiologia”
 css/style.css      wspólne style obu stron
 js/main.js         slider w sekcji „Jeden ekosystem” + atrapa formularza
 img/               logo, favicon i zrzuty ekranu aplikacji
@@ -21,10 +23,11 @@ Do wiadomości
 - Slider zatrzymuje odliczanie, gdy kursor jest nad przyciskami lub treścią slajdu.
 - To makieta: formularz kontaktowy niczego nie wysyła, po kliknięciu
   „Wyślij wiadomość” pokazuje tylko komunikat.
-- Działają linki: logo → strona główna, „System RIS” (menu, stopka, slajd)
-  → podstrona RIS, kotwice do formularza, „Zaloguj się”, mail i telefon.
-  Pozostałe linki (PACS, Teleradiologia, O nas, dokumenty, partnerzy)
-  prowadzą na razie do „#”.
+- Działają linki: logo → strona główna, System RIS / System PACS /
+  Teleradiologia (menu, stopka, slajdy, karty-linki), kotwice do formularza,
+  „Zaloguj się”, „Poznaj Radfellows”, mail i telefon. Pozostałe linki
+  (O nas, Kontakt w menu, dokumenty, partnerzy w stopce) prowadzą do „#”.
+- Treści podstron PACS i Teleradiologia są przykładowe – do weryfikacji.
 - Na ekranach węższych niż 960 px linki menu są ukryte (makieta nie ma
   jeszcze menu mobilnego).
 - Zrzuty ekranu pochodzą ze starych broszur – do podmiany na aktualne,

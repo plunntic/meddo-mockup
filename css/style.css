@@ -40,6 +40,7 @@ a{color:#376eae}a:hover{color:#2a5689}
 .nl:hover,.nl[aria-current="page"]{color:#fff;text-decoration:underline;text-underline-offset:4px}
 .lk{text-decoration:none;color:#1b2533;transition:border-color .15s}.lk:hover{border-color:#376eae !important;color:#1b2533}
 .lk:hover .lk-t{color:#376eae}
+.btn-outline{border-color:#376eae;color:#376eae}.btn-outline:hover{background:#eaf1f9;color:#2a5689}
 
 /* Slider „Jeden ekosystem”: spinner przy odliczaniu, plus po ręcznym wyborze */
 .ic-auto,.ic-manual{display:none;align-items:center;justify-content:center}
